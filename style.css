@@ -29,10 +29,10 @@
     padding: 4px;
     position: relative;
 }
-.profile img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+.cover{
+    width: 400px;
+    height: 200px;
+    border-radius: 17px;
 }
 .profile {
     width: 60px;
